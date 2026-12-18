@@ -86,7 +86,7 @@ jobs:
         run: tar --format=posix -cf "$RUNNER_TEMP/site.tar" -C dist .
 
       - name: upload build
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # pin@v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # pin@v7.0.2
         with:
           archive: true
           name: site-${{ github.run_attempt }}-${{ needs.trigger.outputs.sha }}
@@ -134,7 +134,7 @@ jobs:
         run: python3 .github/scripts/archive-pages.py "$RUNNER_TEMP/site-output" "$RUNNER_TEMP/artifact.tar"
 
       - name: upload pages artifact
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # pin@v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # pin@v7.0.2
         with:
           archive: true
           name: pages-${{ github.run_id }}-${{ github.run_attempt }}
